@@ -1,0 +1,7 @@
+pair_label,category,okr_a,inv_a,cataloger_a,okr_b,inv_b,cataloger_b,n_aligned_cords,exact_full_color_pct,exact_primary_code_pct,same_color_family_pct,same_darkness_tier_pct,darkness_within_1_pct,top_primary_confusions
+"KH0140 (AS125) <-> KH0483 (UR247) [same object VA 42610, fwd]",inter_cataloger_physical_duplicate,KH0140,AS125,katie,KH0483,UR247,gurton,15,100.0,100.0,100.0,100.0,100.0,
+"KH0121 (AS107) <-> KH0473 (UR237) [same object VA 66834, reversed]",inter_cataloger_physical_duplicate,KH0121,UR1107,katie,KH0473,UR237,gurton,26,0.0,0.0,88.46,50.0,96.15,LB->AB (7); YB->AB (7); BS->MB (4); LB->HB (2); YB->W (1)
+"KH0192 (AS175) Part 1 <-> KH0470 (UR233) [Berlin Triptych, excl. Slot 3]",inter_cataloger_split_ledger,KH0192,UR1175,katie,KH0470,UR233,gurton,92,13.04,17.39,48.91,43.48,94.57,W->AB (15); YG->BG (12); LB->PR (10); YB->LG (9); YB->AB (8)
+"KH0192 (AS175) Part 3 <-> KH0469 (UR232) [Berlin Triptych, excl. Slot 4]",inter_cataloger_split_ledger,KH0192,UR1175,katie,KH0469,UR232,gurton,105,20.0,20.0,71.43,73.33,86.67,LB->RB (21); YB->AB (21); YG->AB (12); YB->LG (12); YG->GG (5)
+"KH0491 (UR255) <-> KH0503 (UR267A) [Inkawasi control, same cataloger]",intra_cataloger_matched_pair,KH0491,UR255,julia,KH0503,UR267A,julia,79,24.05,36.71,36.71,36.71,97.47,AB->W (48); MB->W (2)
+"KH0492 (UR256) <-> KH0504 (UR267B) [Inkawasi control, same cataloger]",intra_cataloger_matched_pair,KH0492,UR256,julia,KH0504,UR267B,julia,103,21.36,28.16,37.86,28.16,97.09,AB->W (61); AB->MB (8); MB->W (3); MB->AB (2)

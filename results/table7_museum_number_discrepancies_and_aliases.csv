@@ -1,0 +1,147 @@
+okr_num,okr_inv_num,kfg_aliases,discrepancy_type,okr_museum_num,kfg_staging_museum_num,okr_museum_name,kfg_museum_name,okr_provenance,kfg_provenance,okr_cataloger
+KH0015,AS014,AS014,unnumbered_resolved,,"Am1907,0319.286",British Museum,British Museum,,Unknown,leah
+KH0019,AS018,AS018,alias_or_format_expansion,SA4034,"CG852611-6382, SA4034","""University Museum, University of Pennsylvania""","Penn Museum, University of Pennsylvania",,Unknown,leah
+KH0021,AS020,AS020,alias_or_format_expansion,SA4034,"CG852611-6382, SA4034","""University Museum, University of Pennsylvania""","Penn Museum, University of Pennsylvania",,Unknown,leah
+KH0024,AS023,AS023,alias_or_format_expansion,SA4038,"33921, SA4038","""University Museum, University of Pennsylvania""","Penn Museum, University of Pennsylvania",,Unknown,leah
+KH0031,AS029,AS029,alias_or_format_expansion,40145,"WM-40148, 40145","""Museum Voor Land-en Volkenkunde, Rotterdam, Holland""",Museum Voor Land-en Volkenkunde,Aankoop,Aankoop,leah
+KH0042,UR1034,"UR1034, AS034",alias_or_format_expansion,365240,365240-0,"""National Museum, Smithsonian, Washington, D.C.""","National Museum, Smithsonian",Pachacamac,Pachacamac,tania
+KH0043,AS35A,AS035A,alias_or_format_expansion,X591a,"70.177.69, X591a",Brooklyn Museum,Brooklyn Museum,,Unknown,leah
+KH0044,AS35B,AS035B,alias_or_format_expansion,X591a,"70.177.69, X591a",Brooklyn Museum,Brooklyn Museum,,Unknown,leah
+KH0045,AS035C,AS035C,alias_or_format_expansion,X591a,"70.177.69, X591a",Brooklyn Museum,Brooklyn Museum,,Unknown,leah
+KH0046,AS035D,AS035D,alias_or_format_expansion,X591a,"70.177.69, X591a",Brooklyn Museum,Brooklyn Museum,,Unknown,leah
+KH0087,AS074,AS074,alias_or_format_expansion,64.19.1.7,71.1964.19.1.7,"""Musee de l Homme, Paris, France""","Musee Quai Branly (previous names: Musee de l Homme, Musée d'Ethnographie du Trocadéro)",,"Nazca Valley; Ancon, Central Coast",eric
+KH0088,AS075,AS075,alias_or_format_expansion,64.19.1.5,71.1964.19.1.5,"""Musee de l Homme, Paris, France""","Musee Quai Branly (previous names: Musee de l Homme, Musée d'Ethnographie du Trocadéro)",Pachacamac,"Nazca Valley; Ancon, Central Coast",tania
+KH0089,AS076,AS076,alias_or_format_expansion,64.19.1.4,71.1964.19.1.4,"""Musee de l Homme, Paris, France""","Musee Quai Branly (previous names: Musee de l Homme, Musée d'Ethnographie du Trocadéro)",,"Nazca Valley; Ancon, Central Coast",leah
+KH0090,AS077,AS077,alias_or_format_expansion,64.19.1.3,71.1964.19.1.3,"""Musee de l Homme, Paris, France""","Musee Quai Branly (previous names: Musee de l Homme, Musée d'Ethnographie du Trocadéro)",,"Nazca Valley; Ancon, Central Coast",leah
+KH0091,AS078,AS078,alias_or_format_expansion,64.19.1.2,71.1964.19.1.2,"""Musee Quai Branly, Paris, France""","Musee Quai Branly (previous names: Musee de l Homme, Musée d'Ethnographie du Trocadéro)","""Hacienda Copara, Nazca""","Hacienda Copara, Nazca",leah
+KH0092,AS079,AS079,alias_or_format_expansion,64.19.1.6,71.1964.19.1.6,"""Musee de l Homme, Paris, France""","Musee Quai Branly (previous names: Musee de l Homme, Musée d'Ethnographie du Trocadéro)",,"Nazca Valley; Ancon, Central Coast",tania
+KH0093,AS080,AS080,alias_or_format_expansion,64.19.1.8,71.1964.19.1.8,"""Musee de l Homme, Paris, France""","Musee Quai Branly (previous names: Musee de l Homme, Musée d'Ethnographie du Trocadéro)",,"Nazca Valley; Ancon, Central Coast",leah
+KH0094,AS081,AS081,alias_or_format_expansion,64.19.2,71.1964.19.2,"""Musee de l Homme, Paris, France""","Musee Quai Branly (previous names: Musee de l Homme, Musée d'Ethnographie du Trocadéro)",,Unknown,leah
+KH0095,AS082,AS082,alias_or_format_expansion,64.19.3,71.1964.19.3,"""Musee de l Homme, Paris, France""","Musee Quai Branly (previous names: Musee de l Homme, Musée d'Ethnographie du Trocadéro)",,Unknown,leah
+KH0096,AS083,AS083,alias_or_format_expansion,64.19.7,71.1964.19.7,"""Musee de l Homme, Paris, France""","Musee Quai Branly (previous names: Musee de l Homme, Musée d'Ethnographie du Trocadéro)",,Unknown,leah
+KH0099,AS086,"MM1086, AS086",alias_or_format_expansion,2821,IVc.2821.b,"""Museum fur Volkerkunde, Basel, Switzerland""",Museum der Kulturen,Huacho,"Dr Franz Xavier Weizinger, 1921",leah
+KH0121,UR1107,"UR1107, AS107, UR237, KH0473",substantive_reassignment,VA24370(B),VA66834,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Marquez,Marquez,katie
+KH0140,AS125,"AS125, UR247",substantive_reassignment,VA42670,VA42610,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde,Pachacamac,Marquez,katie
+KH0144,AS129,AS129,substantive_reassignment,VA77098,VA47098,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Ica,Ica,katie
+KH0148,AS132,AS132,sublot_letter_change,VA24369 A,VA24369 B,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Marquez,Marquez,katie
+KH0149,AS133,AS133,sublot_letter_change,VA24369 B,VA24369A,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Marquez,Marquez,katie
+KH0157,UR1141,"UR1141, AS141",sublot_letter_change,VA47124A,VA47124B,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Ica,Ica,katie
+KH0158,AS142,AS142,sublot_letter_change,VA47124B,VA47124A,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Ica,Ica,katie
+KH0163,UR1147,"UR1147, AS147",sublot_letter_change,VA44866A,VA44866C,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Ocucaje,Ocucaje,katie
+KH0165,UR1149,"UR1149, AS149",sublot_letter_change,VA44866C,VA44866A,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Ocucaje,Ocucaje,katie
+KH0169,AS153,AS153,unnumbered_resolved,unnumbered,VA66831,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),,Unknown,katie
+KH0173,AS157,"AS157, N14",unnumbered_resolved,unnumbered,VA42550,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),,Pachacamac,katie
+KH0175,AS159,AS159,sublot_letter_change,VA16138 A,VA16138(B),"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Between Ica and Pisco,Between Ica and Pisco,katie
+KH0176,AS160,AS160,sublot_letter_change,VA16138 B,VA16138 C,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Between Ica and Pisco,Between Ica and Pisco,katie
+KH0177,UR1161,"UR1161, AS161",sublot_letter_change,VA47106A,VA47106C,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Ica,Ica,katie
+KH0185,AS168,AS168,unnumbered_resolved,unnumbered,VA66813,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),,Unknown,katie
+KH0186,AS169,AS169,unnumbered_resolved,unnumbered,VA66814B,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),,Unknown,katie
+KH0189,AS172,AS172,substantive_reassignment,VA16145(A),VA42560,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,katie
+KH0191,AS174,AS174,sublot_letter_change,VA16145 B,VA16145C,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Between Ica and Pisco,Between Ica and Pisco,katie
+KH0193,UR1176,"UR1176, AS176",substantive_reassignment,VA37859(A),VA63043,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Nazca,Nazca,katie
+KH0194,AS177,AS177,sublot_letter_change,VA37859(B),VA37859A,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),near Lima,near Lima,katie
+KH0197,UR1180,"UR1180, AS180",substantive_reassignment,VA66832,VA47126,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Ica,Ica,katie
+KH0199,AS182,AS182,unnumbered_resolved,unnumbered,VA66840A,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),,Unknown,katie
+KH0201,AS183,AS183,unnumbered_resolved,unnumbered,VA66840A,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),,Unknown,katie
+KH0202,AS184,AS184,unnumbered_resolved,unnumbered,VA66840A,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),,Unknown,katie
+KH0203,AS185,AS185,unnumbered_resolved,unnumbered,VA66840A,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),,Unknown,katie
+KH0204,AS186,AS186,unnumbered_resolved,unnumbered,VA66840A,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),,Unknown,katie
+KH0206,AS188,AS188,sublot_letter_change,VA43333B,VA43333C,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,katie
+KH0207,AS189,AS189,substantive_reassignment,VA4334,VA43334,"""Museum für Völkerkunde, Berlin""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,katie
+KH0219,AS201,AS201,sublot_letter_change,TK 4/5419,TK 4/5419B,"""Lowie Museum, University of California, Berkeley""","Phoebe Hearst Museum (Lowie Museum), University of California",Ica,"Grave K, Site T, Soniche cemetery,between Chulpaca and Tate, Ica Valley; Max Uhle excavation",katie
+KH0220,AS202,AS202,sublot_letter_change,TK 4/5419,TK 4/5419A,"""Lowie Museum, University of California, Berkeley""","Phoebe Hearst Museum (Lowie Museum), University of California",,"Grave K, Site T, Soniche cemetery,between Chulpaca and Tate, Ica Valley; Max Uhle excavation",katie
+KH0221,AS203,AS203,sublot_letter_change,TK 4/5419,TK 4/5419C,"""Lowie Museum, University of California, Berkeley""","Phoebe Hearst Museum (Lowie Museum), University of California",,"Grave K, Site T, Soniche cemetery,between Chulpaca and Tate, Ica Valley; Max Uhle excavation",katie
+KH0223,AS205,AS205,sublot_letter_change,TM 4/5446,TM 4/5446B,"""Lowie Museum, University of California, Berkeley""","Phoebe Hearst Museum (Lowie Museum), University of California",,"Grave M, Site T, Ica; excavated by Max Uhle",katie
+KH0224,AS206,AS206,unnumbered_resolved,None,X79.88,"""Museum of Culture History, University of California, Los Angeles""","Museum of Culture History, University of California",,Unknown,katie
+KH0228,AS208/UR083,"AS208, UR083",alias_or_format_expansion,140708,"IX/1961, 140708","""Museum fur Volkerkunde, Vienna""",Museum für Volkerkunde,"""Huaura Valley, near Lima, on Santa Rosalia Hacienda""","Huaura Valley, near Lima, on Santa Rosalia Hacienda",eric
+KH0229,AS209,AS209,alias_or_format_expansion,HP519,"934.19.8, HP519","""Royal Ontario Museum, Toronto""",Royal Ontario Museum,,Unknown,katie
+KH0230,AS210,AS210,alias_or_format_expansion,111407,"170378.1, 111407","""Field Museum of Natural History, Chicago, IL""",Field Museum of Natural History,,Unknown,katie
+KH0264,UR029,UR029,substantive_reassignment,TM 4/5446,s/n D,"""Museum Fur Volkerkunde, Munich, W. Germany""",Museum für Völkerkunde,Atarco,Atarco,cbrezine
+KH0265,UR032,UR032,sublot_letter_change,TM 4/5446,TM 4/5446C,Phoebe Hearst Museum of Anthropology,"Phoebe Hearst Museum of Anthropology (Lowie Museum), University of California",,"Grave M, road between Chulpaca and Tate (Site T), Ica valley",tania
+KH0266,UR033,UR033,substantive_reassignment,7X 4/5446,TM 4/5446C,Phoebe Hearst Museum of Anthropology,"Phoebe Hearst Museum of Anthropology (Lowie Museum), University of California",,"Grave M, road between Chulpaca and Tate (Site T), Ica valley",luca
+KH0268,UR036/UR133,"UR036, UR133",alias_or_format_expansion,CMBE 0901,CMBE 0901 (PE-16),Museo Chileno de Arte Precolombino,Museo Chileno de Arte Precolombino,"""Playa Miller #6, Arica, Chile""","Playa Miller #6, Arica, Chile",tania
+KH0273,UR041,UR041,substantive_reassignment,32.30.30/53(A),32-30-30/55,"""Peabody Museum, Harvard University""","Peabody Museum, Harvard University",,Unknown,katie
+KH0275,UR045,UR045,alias_or_format_expansion,#1,"ML600130, 1",Museo Larco,Museo Larco,,Unknown,tania
+KH0276,UR046,UR046,alias_or_format_expansion,#2,"ML600134, 2",Museo Larco,Museo Larco,"""Pueblo Libre, Lima, Peru""","Pueblo Libre, Lima, Peru",leah
+KH0277,UR047,UR047,alias_or_format_expansion,#3,"ML600007, 3",Museo Larco,Museo Larco,"""Pueblo Libre, Lima, Peru""","Pueblo Libre, Lima, Peru",leah
+KH0278,UR048,UR048,alias_or_format_expansion,#4,"ML600069, 4",Museo Larco,Museo Larco,"""Pueblo Libre, Lima, Peru""","Pueblo Libre, Lima, Peru",leah
+KH0279,UR049,UR049,alias_or_format_expansion,#5,"ML600004, 5",Museo Larco,Museo Larco,,Unknown,leah
+KH0290,UR056A,UR056A,alias_or_format_expansion,3344-1,RV-3344-1,"""Rijksmuseum fur Volkerkunde, Leiden, Holland""",Rijksmuseum fur Volkerkunde,,Unknown,chandra
+KH0291,UR056B,UR056B,alias_or_format_expansion,3344-1,RV-3344-1,"""Rijksmuseum fur Volkerkunde, Leiden, Holland""",Rijksmuseum fur Volkerkunde,,Unknown,chandra
+KH0292,UR056C,UR056C,alias_or_format_expansion,3344-1,RV-3344-1,"""Rijksmuseum fur Volkerkunde, Leiden, Holland""",Rijksmuseum fur Volkerkunde,,Unknown,chandra
+KH0320,UR084,UR084,alias_or_format_expansion,CMBE 0904,CMBE 0904 [PE-19],Museo Chileno de Arte Precolombino,Museo Chileno de Arte Precolombino,"""Playa Miller #6, Arica, Chile""","Playa Miller #6, Arica, Chile",tania
+KH0348,UR112,UR112,kfg_missing_or_unnumbered,1924.18.0001,unnumbered,Museo Temple Radicati,Museo Temple Radicati,,Unknown,eric
+KH0349,UR113,UR113,substantive_reassignment,1931.37.0001,1924.18.0001,"""Museum for World Culture, Goteborg""",Museum of World Culture,Nazca,Nazca,chandra
+KH0350,UR114,UR114,substantive_reassignment,37.31.1,1931.37.0001,"""Museum for World Culture, Goteborg""",Museum of World Culture,Nazca,Nazca,chandra
+KH0351,UR115/UR126,"UR115, UR126",alias_or_format_expansion,16.9.57,1916.09.0057,"""Museum of Worldculture, Goteborg, Sweden""",Museum of World Culture,Pachacamac,Pachacamac,tania
+KH0358,UR118,UR118,alias_or_format_expansion,31.37.2.b,1931.37.0002b,"""Museum for World Culture, Goteborg""",Museum of World Culture,Paracas,Paracas,chandra
+KH0359,UR119,UR119,alias_or_format_expansion,31.37.2.a,1931.37.0002a,"""Museum for World Culture, Goteborg""",Museum of World Culture,Paracas,Paracas,tania
+KH0361,UR121,UR121,substantive_reassignment,1938.45.231,"1924.06.0120, 1938.45.0231","""Museum of Worldculture, Goteborg, Sweden""",Museum of World Culture,Nazca,Nazca,tania
+KH0363,UR123,UR123,alias_or_format_expansion,16.9.56,1916.09.0056,"""Museum of Worldculture, Goteborg, Sweden""",Museum of World Culture,Pachacamac,Pachacamac,tania
+KH0364,UR124,UR124,alias_or_format_expansion,16.9.58,1916.09.0058,"""Museum of Worldculture, Goteborg, Sweden""",Museum of World Culture,Pachacamac,Pachacamac,tania
+KH0365,UR125,UR125,alias_or_format_expansion,31.37.2.c,1931.37.0002c,"""Museum of Worldculture, Goteborg, Sweden""",Museum of World Culture,Paracas,Paracas,tania
+KH0366,UR127,UR127,alias_or_format_expansion,30.2.16.a,1930.02.0016a,"""Museum of Worldculture, Goteborg, Sweden""",Museum of World Culture,Unknown,Unknown,tania
+KH0367,UR128,UR128,alias_or_format_expansion,30.2.16c,1930.02.0016c,"""Museum of Worldculture, Goteborg, Sweden""",Museum of World Culture,unknown,Unknown,eric
+KH0368,UR129,UR129,alias_or_format_expansion,30.2.16e,1930.02.0016e,"""Museum of Worldculture, Goteborg, Sweden""",Museum of World Culture,unknown,Unknown,eric
+KH0369,UR130,UR130,alias_or_format_expansion,916,CMBE 0916 (PE-31),Museo Chileno de Arte Precolombino,Museo Chileno de Arte Precolombino,"""Playa Miller #6, Arica, Chile""","Playa Miller #6, Arica, Chile",tania
+KH0373,UR132,UR132,alias_or_format_expansion,CMBE 0910,CMBE 0910 (PE-25),Museo Chileno de Arte Precolombino,Museo Chileno de Arte Precolombino,"""Playa Miller #6, Arica, Chile""","Playa Miller #6, Arica, Chile",tania
+KH0405,UR166,"UR166, LL02, N5",substantive_reassignment,"41.0/1550, B/3453A",B/8713,"""American Museum of Natural History, NY""",American Museum of Natural History,"""Huando, Chancay, Peru (Gaffron Collection)""","Huando, Chancay, Peru (Gaffron Collection)",gurton
+KH0406,UR167,UR167,alias_or_format_expansion,41.0/1550,"41.0/1550, B/3453A","""American Museum of Natural History, NY""",American Museum of Natural History,Ica,Ica or Cajamarquilla,gurton
+KH0431,UR193,UR193,alias_or_format_expansion,42593,VA42593,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),"""Peru, Fundort: Pachacmac""","Peru, Fundort: Pachacmac",gurton
+KH0432,UR194,UR194,alias_or_format_expansion,47082,VA47082,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Ica,Ica,gurton
+KH0433,UR195,UR195,alias_or_format_expansion,63040,VA63040,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Huacho,Huacho,gurton
+KH0434,UR196,UR196,alias_or_format_expansion,42521,VA42521,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0435,UR197,UR197,alias_or_format_expansion,42523,VA42523,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0436,UR198,UR198,alias_or_format_expansion,63039,VA63039,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),"""Santa Clara, Nazca""","Santa Clara, Nazca",gurton
+KH0437,UR199,UR199,substantive_reassignment,VA42597(A),VA42532,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0438,UR200,UR200,sublot_letter_change,VA42597(B),VA42597(A),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0439,UR201,UR201,alias_or_format_expansion,42597 B,VA42597(B),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0440,UR202,UR202,alias_or_format_expansion,42543,VA42543,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0441,UR203,UR203,substantive_reassignment,VA47114c(A),VA42583,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),unknown,Pachacamac,gurton
+KH0442,UR204,UR204,substantive_reassignment,VA47114c(B),VA47114C(A),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),unknown,Ica,gurton
+KH0443,UR205,UR205,substantive_reassignment,VA47114c(C),VA47114C(B),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),unknown,Ica,gurton
+KH0444,UR206,UR206,alias_or_format_expansion,"""47114 C, c""",VA47114C(C),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),unknown,Ica,gurton
+KH0445,UR207,UR207,alias_or_format_expansion,12179,VA12179,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),unknown,Pacasmayo,gurton
+KH0446,UR208,UR208,alias_or_format_expansion,42549,VA42549,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0447,UR209,UR209,substantive_reassignment,VA16141(A),VA16144,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pisco,Pisco,gurton
+KH0448,UR210,UR210,sublot_letter_change,VA16141(B),VA16141(A),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Ica/Pisco,Ica/Pisco,gurton
+KH0449,UR211,UR211,alias_or_format_expansion,16141 b,VA16141(B),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Ica/Pisco,Ica/Pisco,gurton
+KH0450,UR212,UR212,substantive_reassignment,VA42508(A),VA42513,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0451,UR213,UR213,sublot_letter_change,VA42508(B),VA42508(A),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0453,UR215,UR215,alias_or_format_expansion,22574,VA22574,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),unknown,Chancay,gurton
+KH0454,UR216,UR216,alias_or_format_expansion,42586,VA42586,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0455,UR217,UR217,alias_or_format_expansion,44864 a,VA44864A,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Ocucaje,Ocucaje,gurton
+KH0458,UR220,UR220,sublot_letter_change,VA47114b,VA47114A,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Ica,Ica,gurton
+KH0459,UR221,UR221,substantive_reassignment,VA 471146,VA47114B,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Ica,Ica,gurton
+KH0463,UR226,UR226,substantive_reassignment,VA44677a(A),VA42551,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0464,UR227,UR227,substantive_reassignment,VA44677a(B),VA44677A(A),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pisco,Pisco,gurton
+KH0468,UR231,UR231,substantive_reassignment,VA63038(A),"VA16135A, VA16135B","""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Ica/Pisco,Ica/Pisco,gurton
+KH0469,UR232,UR232,sublot_letter_change,VA63038(B),VA63038(A),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Huacho,Huacho,gurton
+KH0478,UR242,UR242,substantive_reassignment,VA42607(A),VA47094,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Ica,Ica,gurton
+KH0479,UR243,UR243,sublot_letter_change,VA42607(B),VA42607(A),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0480,UR244,UR244,sublot_letter_change,VA42607(C),VA42607(B),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0481,UR245,UR245,sublot_letter_change,VA42607(D),VA42607(C),"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0484,UR248,UR248,substantive_reassignment,VA42578i28,VA42608,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0485,UR249,UR249,alias_or_format_expansion,VA 42578,VA42578i,"""Ethnologisches Museum, Berlin, Germany""",Museum für Völkerkunde (Ethnologische Museum),Pachacamac,Pachacamac,gurton
+KH0535,HP003,HP003,substantive_reassignment,MSP 1389/RN 43370,MSP 1386/RN 43367,Museo de Sitio de Pachacamac,Museo de Sitio de Pachacamac,Pachacamac,Pachacamac,gurton
+KH0536,HP004,HP004,substantive_reassignment,MSP 1389/RN 43367,MSP 1389/RN 43370,Museo de Sitio de Pachacamac,Museo de Sitio de Pachacamac,Pachacamac,Pachacamac,gurton
+KH0558,HP026,HP026,substantive_reassignment,MSP 1422/RN 43403,MSP 1421/RN 43402,Museo de Sitio de Pachacamac,Museo de Sitio de Pachacamac,Pachacamac,Pachacamac,gurton
+KH0559,HP027,HP027,substantive_reassignment,MSP 1422/RN 43404,MSP 1422/RN 43403,Museo de Sitio de Pachacamac,Museo de Sitio de Pachacamac,Pachacamac,Pachacamac,gurton
+KH0567,HP037,HP037,substantive_reassignment,MNAAHP 4202,MNAAHP4134,"Museo Nacional de Historia, Archaeología y Antropología de Perú","Museo Nacional de Arqueología, Antropología e Historia del Perú","Costa Central, Huacho","Costa Central, Huacho",julia
+KH0568,HP038,HP038,alias_or_format_expansion,MNAAHP,MNAAHP4202,"Museo Nacional de Arqueología, Antropología e Historia de Perú","Museo Nacional de Arqueología, Antropología e Historia del Perú",unknown,Unknown,julia
+KH0587,HP056,HP056,substantive_reassignment,MNAAHP 30564,MNAAHP 29935,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru","Museo Nacional de Arqueología, Antropología e Historia del Perú",unknown,Unknown,julia
+KH0588,HP057,HP057,substantive_reassignment,B397/T41299.22,MCAAHP 30564,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru","Museo Nacional de Arqueología, Antropología e Historia del Perú",unknown,Unknown,julia
+KH0589,QU01,"QU001, QU01",substantive_reassignment,B376/T41299.23,"B397,1983.W.2171",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0590,QU02,"QU002, QU02",substantive_reassignment,B388/T41299.24,"B376,1983.W.2172",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0591,QU03,"QU003, QU03",substantive_reassignment,B378/T41299.25,"B388,1983.W.2173",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0592,QU04,"QU004, QU04",substantive_reassignment,B377/T41299.26,"B378,1989.W.2471",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0593,QU05,"QU005, QU05",substantive_reassignment,B384/T41299.27,"B377,1983.W.2174",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0594,QU06,"QU006, QU06",substantive_reassignment,B372/T41299.28,"B384,1989.W.2260",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0595,QU07,"QU007, QU07",substantive_reassignment,B367/T41299.29,"B372,1989.W.2261",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0596,QU08,"QU008, QU08",substantive_reassignment,B366/T41299.30,"B367,1983.W.2175",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0597,QU09,"QU009, QU09",substantive_reassignment,B374/T41299.31,"B366(B-1),1982.W.2157",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0598,QU10,"QU010, QU10",substantive_reassignment,B375/T41299.32,"B374,1989.W.2472",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0599,QU11,"QU011, QU11",substantive_reassignment,B391/T41299.20,"B375 (B-2),1989.W.2262",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0601,QU13,"QU013, QU13",substantive_reassignment,B399/T41299.34,"B369,1983.W.2176.A-B",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0602,QU14,"QU014, QU14",substantive_reassignment,B373/T41299.18,"B399,1983.W.2177",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton
+KH0603,QU15,"QU015, QU15",substantive_reassignment,B383&B383A/T41299.35.A-B,"B373 ,1983.W.2169",Dallas Museum of Art,Dallas Museum of Art,,Unknown,gurton

@@ -39,13 +39,25 @@ Re-running our OKR v2.1.0 (`619` khipus) specimen-level audit against Ashok Khos
   - `mean_cord_value` is now stored as a full floating-point value (raising exact float agreement from `4.3%` to `24.8%`).
   - Cord-level replication (Section 3, `H3a`/`H3b`/`H5c`) remains pinned to the Jan 2024 `KFG_DB_Excel` archive until cord-level Excel/SQL files for the 711-khipu release are publicly archived.
 
+## Update (December 2026 — `v1.0.2`): Inter-Cataloger Color Agreement & Museum-Number Alias Registry
+
+Motivated by **Milillo et al. (2023)** (*Heritage* 6(3): 2355–2378, `doi:10.3390/heritage6030124`) and **FitzPatrick (2025)** (BEARC), who warn against visual Ascher color-code flattening across catalogers and lingering historical museum-number errors, `src/audit_inter_cataloger_color_and_museum_aliases.py` adds two new concordance tables without altering frozen `v1.0.0` outputs:
+
+1. **Inter-Cataloger vs. Intra-Cataloger Ascher Color Agreement (`results/table6_inter_cataloger_color_agreement.csv`):**
+   - On the **same physical Berlin artifact** cataloged by both Ascher and Urton (`KH0121`/`AS107` ↔ `KH0473`/`UR237`, `VA 66834`, reversed, `n = 26` cords), exact `FULL_COLOR` and primary `COLOR_CD_1` agreement is **`0.0%`**, yet **color-family agreement is `88.5%`** and **OKR darkness-tier agreement within `±1` is `96.2%`** (driven purely by brown-hue notation shifts: `LB→AB` 7, `YB→AB` 7, `BS→MB` 4). On high-contrast duplicate `KH0140`/`AS125` ↔ `KH0483`/`UR247` (`VA 42610`, `n = 15`), exact agreement reaches **`100.0%`**.
+   - Across the **Berlin Triptych** (`KH0192` [Ascher] vs. `KH0470`/`KH0469` [Urton]), exact primary-code match is `17.4–20.0%`, rising to **`86.7–94.6%`** on darkness `±1` (in Part 3, entire 21-cord columns shift systematically: `LB→RB` 21/21, `YB→AB` 21/21).
+   - Even in **intra-cataloger Inkawasi matched pairs** (`UR255↔UR267A`, `UR256↔UR267B`, same cataloger `julia`), `AB↔W` boundary shifts keep exact primary-code match at `28.2–36.7%` while darkness `±1` reaches **`97.1–97.5%`**. Computational khipu color analyses should therefore pair exact Ascher codes with family/darkness-tier sensitivity checks.
+2. **Systematic Museum-Number Discrepancy & Alias Registry (`results/table7_museum_number_discrepancies_and_aliases.csv`):**
+   - Comparing `MUSEUM_NUM` across all `611` directly matched OKR v2.1.0 ↔ KFG staging specimens surfaces **`146` normalized discrepancies**: **`47` substantive inventory reassignments** (e.g., `KH0121`: `VA24370(B) → VA66834`; `KH0140`: `VA42670 → VA42610`; `KH0144`: `VA77098 → VA47098`; `KH0189`: `VA16145(A) → VA42560`; `KH0193`: `VA37859(A) → VA63043`), **`25` sub-lot letter changes** (e.g., `KH0469`: `VA63038(B) → VA63038(A)`), **`11` `unnumbered`/`None` resolutions** to concrete museum numbers, **`62` format/alias expansions**, and `1` KFG missing/unnumbered entry.
+
 ## Repository Structure
 
 ```text
 src/
-  master_concordance_611.py    # End-to-end 1-to-1 audit (Jan 2024 KFG, n=611) & H3/H5c replication
-  audit_kfg_staging_711.py     # Specimen-level verification against KFG staging (711 rows)
-  make_figures.py              # Generates all 4 publication figures (300 DPI)
+  master_concordance_611.py                          # End-to-end 1-to-1 audit (Jan 2024 KFG, n=611) & H3/H5c replication
+  audit_kfg_staging_711.py                           # Specimen-level verification against KFG staging (711 rows)
+  audit_inter_cataloger_color_and_museum_aliases.py  # Inter-cataloger color agreement & museum-number discrepancy registry
+  make_figures.py                                    # Generates all 4 publication figures (300 DPI)
 notebooks/
   01_okr_kfg_concordance.ipynb # Executed summary & verification notebook
 results/
@@ -54,6 +66,8 @@ results/
   table3_cord_level_benchmark_611.csv
   table4_kfg_replication_h3_h5c_611.csv
   table5_kfg_staging_711_comparison.csv
+  table6_inter_cataloger_color_agreement.csv
+  table7_museum_number_discrepancies_and_aliases.csv
   master_matched_611.csv
   kfg_h3a_611.csv, kfg_h3b_611.csv, kfg_h5c_611.csv
 figures/
