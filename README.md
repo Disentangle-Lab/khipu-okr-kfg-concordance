@@ -1,6 +1,6 @@
 # OKR v2.1.0 vs. KFG: Cross-Repository Concordance & Schema Audit
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24619587.svg)](https://doi.org/10.5281/zenodo.24619587)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24619586.svg)](https://doi.org/10.5281/zenodo.24619586)
 
 Maria Contreras ([Disentangle Lab](https://github.com/Disentangle-Lab)) · companion to [Khipu-ML](https://github.com/Disentangle-Lab/Khipu-ML), [khipu-intra-grammar](https://github.com/Disentangle-Lab/khipu-intra-grammar), [khipu-structural-graphs](https://github.com/Disentangle-Lab/khipu-structural-graphs), and [khipu-semantic-alignment](https://github.com/Disentangle-Lab/khipu-semantic-alignment)
 
