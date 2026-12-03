@@ -4,9 +4,11 @@
 
 Maria Contreras ([Disentangle Lab](https://github.com/Disentangle-Lab)) · companion to [Khipu-ML](https://github.com/Disentangle-Lab/Khipu-ML), [khipu-intra-grammar](https://github.com/Disentangle-Lab/khipu-intra-grammar), [khipu-structural-graphs](https://github.com/Disentangle-Lab/khipu-structural-graphs), and [khipu-semantic-alignment](https://github.com/Disentangle-Lab/khipu-semantic-alignment)
 
-Reproducible inter-database concordance audit comparing the **Open Khipu Repository (OKR v2.1.0, 619 khipus; DOI: `10.5281/zenodo.18025748`)** and the **Khipu Field Guide (KFG, 650 rows; `khipufieldguide/data-science-khipu-article`)**.
+Reproducible inter-database concordance audit comparing the **Open Khipu Repository (OKR v2.1.0, 619 khipus; DOI: `10.5281/zenodo.18025748`)** and the **Khipu Field Guide (KFG, 650 rows; public GitHub snapshot `khipufieldguide/data-science-khipu-article` @ commit `167b8df`, Jan 9, 2024)**, plus a December 2026 verification against Ashok Khosla's updated **711-khipu KFG staging `khipu_summary.csv`**.
 
-## Key Findings (`n = 611` exact 1-to-1 physical matches)
+> **Update (Dec 2026 — KFG Staging 711-Khipu Verification):** Ashok Khosla kindly shared the updated 711-row `khipu_summary.csv` from the current KFG staging build (`staging.khipufieldguide.com`). Verification (`src/audit_kfg_staging_711.py`, `results/table5_kfg_staging_711_comparison.csv`) confirms that the **`2,313`-cord silent subsidiary drop** and **3 duplicate `okr_name` collisions** documented below were **specific to the Jan 2024 `data-science-khipu-article` snapshot** and are **resolved in the current KFG build** (see Section "Update: Verification Against KFG Staging" below).
+
+## Key Findings (Jan 2024 Public KFG Snapshot, `n = 611` exact 1-to-1 physical matches)
 
 1. **Exact 1-to-1 Corpus Accounting:**
    - **OKR v2.1.0 (`619`)** = `611` matched (`593` by `OKR_NUM == okr_name` + `18` Dallas Museum of Art `QU01–QU18` matched by `INVESTIGATOR_NUM == original_name`) + `8` OKR-only.
@@ -15,9 +17,9 @@ Reproducible inter-database concordance audit comparing the **Open Khipu Reposit
    - `TWIST` (both S/Z known, `n = 27,994`): **100.00%** exact agreement (`0` mismatches).
    - `ATTACHMENT` (both R/V known, `n = 23,027`): **100.00%** exact agreement (`0` mismatches).
    - `VALUE` (unknotted, `n = 10,705`): **98.91%**; clean decimal (`n = 17,933`): **93.66%** (`87.3%` of mismatches are implicit zero-tier vertical spacing shifts such as `45` vs `405`); non-clean decimal (`n = 5,114`): **3.77%**.
-3. **Silent Subsidiary Drop in KFG `khipu_summary.csv`:**
-   - `63 / 399` subsidiary-bearing khipus (`15.8%`) report `0` subsidiaries in `khipu_summary.csv`, silently dropping **`2,313 / 15,115` subsidiary cords (`15.3%`)**.
-   - `62 / 63` affected khipus (`99.8%` of dropped cords) come from just two recent OKR catalogers: `julia` (`44/51`, `1,716` cords) and `jclindaniel` (`18/20`, `593` cords). In `52 / 63` cases, the subsidiaries remain intact inside `KFG_DB_Excel/*.xlsx` and `KFG_DB.SQL`, isolating a `khipu_summary.csv` aggregation bug.
+3. **Silent Subsidiary Drop in Jan 2024 KFG `khipu_summary.csv` *(resolved in current KFG staging build)*:**
+   - In the Jan 2024 `data-science-khipu-article` snapshot (`167b8df`), `63 / 399` subsidiary-bearing khipus (`15.8%`) report `0` subsidiaries in `khipu_summary.csv`, silently dropping **`2,313 / 15,115` subsidiary cords (`15.3%`)**.
+   - `62 / 63` affected khipus (`99.8%` of dropped cords) come from just two recent OKR catalogers: `julia` (`44/51`, `1,716` cords) and `jclindaniel` (`18/20`, `593` cords). In `52 / 63` cases, the subsidiaries remain intact inside `KFG_DB_Excel/*.xlsx` and `KFG_DB.SQL`, isolating a `khipu_summary.csv` aggregation bug that has since been fixed in the current KFG staging build.
 4. **Schema Harmonization:**
    - Restricting OKR clusters to `cord_cluster.CLUSTER_LEVEL = 1` lifts exact cluster agreement from `31.3%` to **`94.9%`** (remaining `~5%` driven by KFG singleton imputation on unsegmented OKR khipus).
    - Switching from `COLOR_CD_1` to `FULL_COLOR` (`PCORD_FLAG != 1`) lifts exact unique-color agreement from `25.7%` to **`71.0%`** (`79.5%` cord-by-cord).
@@ -26,12 +28,24 @@ Reproducible inter-database concordance audit comparing the **Open Khipu Reposit
    - **KFG H3b (Numeric tabular homology, KFG vertical values):** `n = 330`, median $\Delta = +0.4027$ (`83.3%` positive), $p = 3.05 \times 10^{-38}$ (museum-collapsed $p = 1.19 \times 10^{-9}$; OKR–KFG Spearman $r = 0.6887$).
    - **KFG H5c (Cross-group exact slot sums):** `first/last` $45$ vs. $22.85$ expected ($1.97\times$, aggregate $p = 0.0010$); `any-row` $57$ vs. $41.31$ ($1.38\times$, aggregate $p = 0.0090$).
 
+## Update (December 2026): Verification Against KFG Staging (711 Khipus)
+
+Re-running our OKR v2.1.0 (`619` khipus) specimen-level audit against Ashok Khosla's updated 711-row `khipu_summary.csv` (`src/audit_kfg_staging_711.py` → `results/table5_kfg_staging_711_comparison.csv`) shows:
+
+- **Expanded 1-to-1 coverage & zero duplicates:** `617 / 619` OKR khipus match (`611` directly by `OKR_NUM == kfg_name` + `6` multi-part specimens via `aliases`), with `2` OKR-only (`KH0146`, `KH0483`), **`0` duplicate rows** (the 3 collisions from 2024 are fixed), and `94` KFG-only khipus (`KH0653–KH0702`, `CM009`, `KT002–KT005`, `RA001–RA010`, `RS001`, plus multi-part splits).
+- **Subsidiary aggregation bug resolved:** Zero-subsidiary discrepancies drop from `63 / 399` khipus (`2,313` cords, `15.3%`) in Jan 2024 down to **`2 / 403` khipus (`6 / 15,317` cords, `0.04%`)**: `KH0491` (`UR255`, 4 level-2/3 cords in OKR) and `KH0525` (`UR287`, 2 level-2 cords in OKR). For example, `KH0498` (`UR262`) now matches OKR v2.1.0 exactly (`490` total cords = `138` pendants + `352` subsidiaries). Exact subsidiary-cord agreement increases from `84.0%` ($r = 0.7622$) to **`92.2%`** ($r = 0.9408$), and total-cord agreement from `85.3%` to **`89.1%`** ($r = 0.9582$).
+- **Schema changes in the new summary CSV:**
+  - `num_knots` now reports **knot-cluster counts** rather than individual knots (e.g., `KH0498`: `725` knot clusters vs. `1,808` individual knots in OKR; `KH0192`: `413` vs. `913`; `KH0468`: `480` vs. `1,057`), explaining why exact agreement against OKR's individual-knot count shifts from `81.0%` to `18.0%`.
+  - `mean_cord_value` is now stored as a full floating-point value (raising exact float agreement from `4.3%` to `24.8%`).
+  - Cord-level replication (Section 3, `H3a`/`H3b`/`H5c`) remains pinned to the Jan 2024 `KFG_DB_Excel` archive until cord-level Excel/SQL files for the 711-khipu release are publicly archived.
+
 ## Repository Structure
 
 ```text
 src/
-  master_concordance_611.py   # End-to-end 1-to-1 audit (n=611) & KFG H3/H5c replication
-  make_figures.py             # Generates all 4 publication figures (300 DPI)
+  master_concordance_611.py    # End-to-end 1-to-1 audit (Jan 2024 KFG, n=611) & H3/H5c replication
+  audit_kfg_staging_711.py     # Specimen-level verification against KFG staging (711 rows)
+  make_figures.py              # Generates all 4 publication figures (300 DPI)
 notebooks/
   01_okr_kfg_concordance.ipynb # Executed summary & verification notebook
 results/
@@ -39,6 +53,7 @@ results/
   table2_subsidiary_drop_611.csv
   table3_cord_level_benchmark_611.csv
   table4_kfg_replication_h3_h5c_611.csv
+  table5_kfg_staging_711_comparison.csv
   master_matched_611.csv
   kfg_h3a_611.csv, kfg_h3b_611.csv, kfg_h5c_611.csv
 figures/
