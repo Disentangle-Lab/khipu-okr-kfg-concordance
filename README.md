@@ -86,3 +86,8 @@ figures/
    python src/master_concordance_611.py
    python src/make_figures.py
    ```
+
+## Citation & Author
+
+- **Author:** Maria Contreras (Disentangle Lab · ORCID: [0009-0003-0749-4971](https://orcid.org/0009-0003-0749-4971))
+- **Citation:** See [`CITATION.cff`](CITATION.cff) (Zenodo Concept DOI: [`10.5281/zenodo.24619586`](https://doi.org/10.5281/zenodo.24619586)).
