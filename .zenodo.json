@@ -1,0 +1,22 @@
+{
+  "title": "OKR v2.1.0 vs. KFG Concordance Audit: Cross-Repository Reconciliation, Schema Audits, and Cross-Pipeline Grammar Replication",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Contreras, Maria",
+      "affiliation": "Disentangle Lab",
+      "orcid": "0009-0003-0749-4971"
+    }
+  ],
+  "description": "Reproducible inter-database concordance audit comparing the Open Khipu Repository (OKR v2.1.0, 619 khipus) and the Khipu Field Guide (KFG, 650 archival records and 711 staging workbooks), documenting exact 1-to-1 reconciliation (611 shared specimens), cord-level physical agreement (100.00% on S/Z twist and R/V attachment across 33,752 pendants), five pipeline/transcription divergences (including subsidiary cord drops, cluster-level harmonization, inter-cataloger color benchmarks, vertical-distance decimal inference, and 146 museum-number discrepancies), and cross-pipeline within-khipu grammar replication (H3a, H3b, H5c). Licensed under Apache-2.0 (see LICENSE and NOTICE).",
+  "keywords": [
+    "Inka khipu",
+    "quipu",
+    "Andean archaeology",
+    "Open Khipu Repository",
+    "Khipu Field Guide",
+    "database concordance",
+    "computational archaeology"
+  ]
+}
