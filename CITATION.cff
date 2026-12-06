@@ -5,7 +5,7 @@ version: "1.0.2"
 doi: 10.5281/zenodo.24619586
 type: software
 date-released: "2026-12-03"
-license: MIT
+license: Apache-2.0
 repository-code: "https://github.com/Disentangle-Lab/khipu-okr-kfg-concordance"
 authors:
   - family-names: "Contreras"
